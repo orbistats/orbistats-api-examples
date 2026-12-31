@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "event_id": "SYNTH-EVENT-001",
+  "event_type": "score.changed",
+  "occurred_at": "2026-01-01T12:00:00Z",
+  "source": "local-demo",
+  "payload": {
+    "home_score": 1,
+    "away_score": 0
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "orbistats-api-examples",
+  "private": true,
+  "version": "0.1.0",
+  "description": "JavaScript integration example templates for Orbistats",
+  "scripts": {
+    "example:help": "node examples/javascript/fetch-example.mjs --help"
+  }
+}

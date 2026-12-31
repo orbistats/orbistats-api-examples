@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Orbistats API Examples"
+type: software
+authors:
+  - name: "Orbistats"
+url: "https://github.com/orbistats/orbistats-api-examples"
+version: "0.1.0"
